@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Memory Game</title>
+  <link rel="stylesheet" href="game.css">
+</head>
+<body>
+
+<h2>Memory Game 🧠</h2>
+
+<div class="info">
+  ⏱️ Time: <span id="time">0</span>s |
+  🏆 Score: <span id="score">0</span>
+</div>
+
+<button onclick="restartGame()">Restart 🔄</button>
+
+<div class="game" id="game"></div>
+
+<audio id="matchSound" src="https://www.soundjay.com/buttons/sounds/button-3.mp3"></audio>
+<audio id="wrongSound" src="https://www.soundjay.com/buttons/sounds/button-10.mp3"></audio>
+
+<script src="game.js"></script>
+</body>
+</html>
